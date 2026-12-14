@@ -1,0 +1,7 @@
+layers: 20
+height: 4.0 mm
+length: 1759.29 mm
+filament diameter: 1.75 mm
+volume: 4.23 cm3
+mass: 5.25 g
+prints per kilogram: 190
